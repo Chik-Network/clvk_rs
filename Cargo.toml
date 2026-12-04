@@ -3,7 +3,7 @@ members = ["fuzz", "tools", "wheel", "clvk-fuzzing"]
 
 [package]
 name = "clvkr"
-version = "0.23.0"
+version = "0.24.0"
 authors = ["Richard Kiss <him@richardkiss.com>"]
 edition = "2024"
 license = "Apache-2.0"
@@ -45,13 +45,13 @@ lto = "thin"
 
 [workspace.dependencies]
 bitflags = "2.13.2"
-clvkr = { path = ".", version = "0.23.0" }
-clvk-fuzzing = { path = "./clvk-fuzzing", version = "0.23.0" }
+clvkr = { path = ".", version = "0.24.0" }
+clvk-fuzzing = { path = "./clvk-fuzzing", version = "0.24.0" }
 lazy_static = "1.5.1"
 num-bigint = "0.4.8"
 num-traits = "0.2.19"
 num-integer = "0.1.46"
-chik-bls = "0.52.1"
+chik-bls = "0.55.0"
 chik-sha2 = "0.52.1"
 hex-literal = "1.1.0"
 # for secp sigs
